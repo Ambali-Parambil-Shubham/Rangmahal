@@ -649,13 +649,13 @@ class DatabaseManager {
           whatsappNumber: '918874393902',
           email: 'rangmahalbyshantam@gmail.com',
           address: {
-            line1: 'Design Atelier & Studio Hub',
-            cityState: 'Prayagraj (Allahabad), Uttar Pradesh',
+            line1: '144, Aryanagar',
+            cityState: 'Prayagraj, Uttar Pradesh — 211003',
             country: 'India (Serving Prayagraj, Lucknow & Varanasi)',
-            note: 'Available for site consultations across Prayagraj, Lucknow & Varanasi.'
+            note: 'Studio Consultations by Appointment. Serving Prayagraj, Lucknow & Varanasi.'
           },
-          googleMapsEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115348.16912384918!2d81.7787!3d25.4358!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x398534c9b20bd4f7%3A0x4cae479e00000000!2sPrayagraj%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin',
-          googleMapsDirectionsUrl: 'https://maps.google.com/?q=Prayagraj+Uttar+Pradesh+India'
+          googleMapsEmbedUrl: 'https://maps.google.com/maps?q=Rangmahal+by+shantam,+144,+aryanagar,+Prayagraj,+Uttar+Pradesh+211003&t=&z=16&ie=UTF8&iwloc=&output=embed',
+          googleMapsDirectionsUrl: 'https://maps.app.goo.gl/Nx7xhmvAqrx3xbkS6'
         },
         social: {
           instagram: 'https://www.instagram.com/rangmahalbyshantam/',
